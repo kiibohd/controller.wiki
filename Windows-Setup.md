@@ -11,8 +11,7 @@ Bytes or the bootloader will not work. Things will likely break if there are
 and have programming knowledge, I will accept patches to fix any issues
 regarding spaces in paths.
 
-Cygwin
-——————
+### Cygwin
 
 First make sure Cygwin is installed - http://www.cygwin.com/ - 32bit or 64bit
 is fine. Make sure the following are installed:
@@ -72,3 +71,7 @@ Download `gcc-arm-none-eabi*win32.zip`.
 Then extract all the folders/files in the zip to the Cygwin `/usr/local`
 directory.  Mine is `C:\cygwin64\usr\local`.  Or, you can setup paths using
 the installer (you have to be more careful, avoid spaces in paths).
+
+### What's next
+
+Please see [[Configuration|Configuration]] to setup your keyboard.
