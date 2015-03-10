@@ -37,9 +37,11 @@ If you want to build the bootloader, install the following
     #need to install ruby?    
     sudo gem install serialport
 
-If you want to debug, install
+If you want to debug,
 
     sudo port install screen
+    cp 98-kiibohd.rules /etc/udev/rules.d
+    udevadm control --reload-rules
 
 If you don't know what to install, then install everything above. It won't hurt! :D
 
@@ -65,6 +67,12 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
 
     brew tap paxswill/homebrew-paxswill
     brew install arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+
+If you want to debug,
+
+    brew install screen
+    cp 98-kiibohd.rules /etc/udev/rules.d
+    udevadm control --reload-rules
 
 ### What's next
 
