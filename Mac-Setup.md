@@ -32,6 +32,17 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
 
     sudo port install arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
 
+If you want to build the bootloader, install the following
+
+    #need to install ruby?    
+    sudo gem install serialport
+
+If you want to debug, install
+
+    sudo port install screen
+
+If you don't know what to install, then install everything above. It won't hurt! :D
+
 **NOTE:** The dfu Bootloader will not build correctly with the old version of
 arm-none-eabi-gcc that Macports currently has (4.7.3). This is due to a bug
 with lto (link time optimizations) which makes the resulting binary too big to
