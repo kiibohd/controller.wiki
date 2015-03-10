@@ -111,8 +111,8 @@ First place the keyboard into re-flash mode.  This can be done either by
 pressing the re-flash button on the PCB/Teensy.  Or by entering the Kiibohd
 Virtual Serial Port and using the 'reload' command.
 
-The load script that is created during the build can load the firmware over
-USB.  Either run it with sudo, .
+The load script that is created during the build can install the firmware over
+USB.
 
 To load the newly built firmware, run: `./load`.
 
