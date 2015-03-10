@@ -12,11 +12,22 @@ In general, install the following packages
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
-    pacman -S avr-binutils avr-gcc avr-libc
+    pacman -S --needed avr-binutils avr-gcc avr-libc
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
-    pacman -S arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+    pacman -S --needed arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+
+If you want to build the bootloader, install the following
+
+    pacman -S --needed ruby   
+    gem install serialport
+
+If you want to debug, install
+
+    sudo pacman -S --needed install screen
+
+If you don't know what to install, then install everything above. It won't hurt! :D
 
 ### Ubuntu
 
@@ -35,6 +46,17 @@ If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install th
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
     sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi dfu-util
+
+If you want to build the bootloader, install the following
+
+    sudo apt-get install ruby   
+    sudo gem install serialport
+
+If you want to debug, install
+
+    sudo apt-get install screen
+
+If you don't know what to install, then install everything above. It won't hurt! :D
 
 ### Other OS
 
