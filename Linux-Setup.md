@@ -23,9 +23,11 @@ If you want to build the bootloader, install the following
     pacman -S --needed ruby   
     gem install serialport
 
-If you want to debug, install
+If you want to debug,
 
     sudo pacman -S --needed install screen
+    cp 98-kiibohd.rules /etc/udev/rules.d
+    udevadm control --reload-rules
 
 If you don't know what to install, then install everything above. It won't hurt! :D
 
