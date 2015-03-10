@@ -1,3 +1,7 @@
+This page describes how to build the keyboard firmware.
+If you wish to compile the bootloader instead,
+see the [[Bootloader|Bootloader]] page.
+
 Building
 --------
 
