@@ -10,5 +10,7 @@ If you would like to configure your own keyboard then please start by
 looking at the setup page for your OS.
 
 [[Windows Setup|Windows Setup]]
+
 [[Mac Setup|Mac Setup]]
+
 [[Linux Setup|Linux Setup]]
