@@ -1,6 +1,6 @@
 The Kiibohd Controller
 ======================
-TODO
+**TODO:** Add general information about Kiibohd
 
 Please give authors credit for modules used if you use in a distributed
 product :D
