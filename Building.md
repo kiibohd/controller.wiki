@@ -80,6 +80,30 @@ Scanning dependencies of target SizeAfter
 
 If you see "Build files have been written" then you are good. If you have errors then you are probably missing some software, so please see your OS's setup page.
 
+### NOTES:
+
+If you are on windows and get the following error, you have not setup wincmake correctly:
+
+```bash
+$ make
+[  5%] Generating KLL Layout
+Scanning dependencies of target kiibohd.elf
+[ 11%] Building C object CMakeFiles/kiibohd.elf.dir/main.c.o
+../main.c:28:19: fatal error: macro.h: No such file or directory
+ #include <macro.h>
+                   ^
+compilation terminated.
+CMakeFiles/kiibohd.elf.dir/build.make:67: recipe for target 'CMakeFiles/kiibohd.elf.dir/main.c.o' failed
+make[2]: *** [CMakeFiles/kiibohd.elf.dir/main.c.o] Error 1
+CMakeFiles/Makefile2:98: recipe for target 'CMakeFiles/kiibohd.elf.dir/all' failed
+make[1]: *** [CMakeFiles/kiibohd.elf.dir/all] Error 2
+Makefile:75: recipe for target 'all' failed
+make: *** [all] Error 2
+```
+
+If you have already added the line to your `~/.bashrc` try restarting your
+cygwin shell. Please see [[Windows Setup|Windows Setup]]
+
 Installing Firmware
 -------------------
 
@@ -94,6 +118,8 @@ To load the newly built firmware, run: `./load`.
 
 Note: If you get a permission denied error on Linux or Mac then please run the
 command with sudo, or install the udev rule.
+
+Note: On windows, be patient the first couple of times, Windows is slow at installing drivers...
 
 ### What's next
 
