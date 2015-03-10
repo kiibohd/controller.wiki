@@ -1,5 +1,7 @@
 Some devices like the Teensy already come with their own bootloader. However, if you buy an individual chip for a pcb, then it most likely does not come with a bootloader, and must be flashed on by hand.
 
+**TODO:** Is it possible to add steps for windows?
+
 Building Bootloader
 -------------------
 
