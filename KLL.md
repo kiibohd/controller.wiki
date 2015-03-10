@@ -7,10 +7,16 @@ In addition, this keymapping scheme supports static and dynamic layering as well
 
 For full information about the spec please read the linked pdf above.
 
-**TODO:* Add some examples for how to do simple kll things such as adding a new layout (workman?) or editing/adding layers.
+**TODO:** Add some examples for how to do simple kll things such as adding a new layout (workman?) or editing/adding layers.
 
 > NOTE: Each keymap is done after the entire file is processed. This means that within the file the order
 >       of assignment does *not* matter (if you assign the same thing twice, then yes the most recent one
 >       takes priority).
 
 > NOTE: Don't use defaultMap.kll to change your layouts. This will work, but they will not be portable.
+
+For information on how to use and combine kll files please see the [[Configuration|Configuration]] page.
+
+### What's next
+
+Please see [[Building|Building]] for how to compile and install the firmware on a keyboard.
