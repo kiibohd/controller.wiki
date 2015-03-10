@@ -1,23 +1,5 @@
 Linux is the ideal build environment. At the moment you must install all the software yourself, but in the near future I'll make available an Arch Linux VM for building/manufacturing tests.
 
-In general, if you do not see your distribution listed then you can still build as long as you can find the packages to install. These depend a bit on which targets you are trying to build, but the general ones are:
-- cmake (2.8 and higher)
-- git
-- ctags (recommended, not required)
-- python3
-- libusb1.0 (and -devel)
-- make
-
-AVR Specific (Teensy 1.0/++,2.0/++) (try to use something recent, suggested
-versions below)
-- avr-gcc      (~4.8.0)
-- avr-binutils (~2.23.2)
-- avr-libc     (~1.8.0)
-
-ARM Specific (Teensy 3.0/3.1, Infinity Keyboard, McHCK)
-- arm-none-eabi-gcc
-- arm-none-eabi-binutils
-
 Note: Try to choose a recent distribution as the virtual console is broken in the 3.10 linux kernel, but fixed in later versions such as 3.16 or 3.19
 
 ### Arch Linux
@@ -53,6 +35,26 @@ If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install th
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
     sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi dfu-util
+
+### Other OS
+
+If you do not see your distribution listed then you can still build as long as you can find the packages to install. These depend a bit on which targets you are trying to build, but the general ones are:
+- cmake (2.8 and higher)
+- git
+- ctags (recommended, not required)
+- python3
+- libusb1.0 (and -devel)
+- make
+
+AVR Specific (Teensy 1.0/++,2.0/++) (try to use something recent, suggested
+versions below)
+- avr-gcc      (~4.8.0)
+- avr-binutils (~2.23.2)
+- avr-libc     (~1.8.0)
+
+ARM Specific (Teensy 3.0/3.1, Infinity Keyboard, McHCK)
+- arm-none-eabi-gcc
+- arm-none-eabi-binutils
 
 ### What's next
 
