@@ -25,12 +25,15 @@ Note: Try to choose a recent distribution as the virtual console is broken in th
 All packages are available in the official Arch repositories (AUR not needed).
 
 In general, install the following packages
+
     pacman -S --needed git cmake make python libusb ctags
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
+
     pacman -S avr-binutils avr-gcc avr-libc
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
+
     pacman -S arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
 
 ### Ubuntu
@@ -40,12 +43,15 @@ If you are on Ubuntu 12.04 LTS please make sure you have all the updates. If you
 Open up a terminal and run the following commands (you can copy/paste if you want). Note: You will be asked for your password - it is needed to get administrator privileges to install software. Also, you will not see anything as you type your password, it is normal, they hide the letters for security :)
 
 In general, install the following packages
+
     sudo apt-get install git cmake ctags libusb-1.0-0-dev
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
+
     sudo apt-get install binutils-avr gcc-avr avr-libc
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
+
     sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi dfu-util
 
 ### What's next
