@@ -1,0 +1,53 @@
+Linux is the ideal build environment. At the moment you must install all the software yourself, but in the near future I'll make available an Arch Linux VM for building/manufacturing tests.
+
+In general, if you do not see your distribution listed then you can still build as long as you can find the packages to install. These depend a bit on which targets you are trying to build, but the general ones are:
+- cmake (2.8 and higher)
+- git
+- ctags (recommended, not required)
+- python3
+- libusb1.0 (and -devel)
+- make
+
+AVR Specific (Teensy 1.0/++,2.0/++) (try to use something recent, suggested
+versions below)
+- avr-gcc      (~4.8.0)
+- avr-binutils (~2.23.2)
+- avr-libc     (~1.8.0)
+
+ARM Specific (Teensy 3.0/3.1, Infinity Keyboard, McHCK)
+- arm-none-eabi-gcc
+- arm-none-eabi-binutils
+
+Note: Try to choose a recent distribution as the virtual console is broken in the 3.10 linux kernel, but fixed in later versions such as 3.16 or 3.19
+
+### Arch Linux
+
+All packages are available in the official Arch repositories (AUR not needed).
+
+In general, install the following packages
+    pacman -S --needed git cmake make python libusb ctags
+
+If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
+    pacman -S avr-binutils avr-gcc avr-libc
+
+If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
+    pacman -S arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+
+### Ubuntu
+
+If you are on Ubuntu 12.04 LTS please make sure you have all the updates. If you are on a pre 12.04 OS please consider upgrading as the older kernel has an issue with the serial console.
+
+Open up a terminal and run the following commands (you can copy/paste if you want). Note: You will be asked for your password - it is needed to get administrator privileges to install software. Also, you will not see anything as you type your password, it is normal, they hide the letters for security :)
+
+In general, install the following packages
+    sudo apt-get install git cmake ctags libusb-1.0-0-dev
+
+If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
+    sudo apt-get install binutils-avr gcc-avr avr-libc
+
+If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
+    sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi dfu-util
+
+### What's next
+
+Please see [[Configuration|Configuration]] to setup your keyboard.
