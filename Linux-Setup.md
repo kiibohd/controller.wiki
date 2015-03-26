@@ -16,7 +16,7 @@ If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install th
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
-    pacman -S --needed arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+    pacman -S --needed arm-none-eabi-binutils arm-none-eabi-gcc arm-none-eabi-newlib dfu-util
 
 If you want to build the bootloader, install the following
 
@@ -79,6 +79,7 @@ versions below)
 ARM Specific (Teensy 3.0/3.1, Infinity Keyboard, McHCK)
 - arm-none-eabi-gcc
 - arm-none-eabi-binutils
+- arm-none-eabi-newlib
 
 ### What's next
 
