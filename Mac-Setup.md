@@ -37,12 +37,6 @@ If you want to build the bootloader, install the following
     #need to install ruby?    
     sudo gem install serialport
 
-If you want to debug, (this isn't linux, ignore the next 3 lines -- @infowolfe)
-
-    sudo port install screen
-    cp 98-kiibohd.rules /etc/udev/rules.d
-    udevadm control --reload-rules
-
 If you don't know what to install, then install everything above. It won't hurt! :D
 
 **NOTE:** The dfu Bootloader will not build correctly with the old version of
