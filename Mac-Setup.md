@@ -68,12 +68,6 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
     brew tap paxswill/homebrew-paxswill
     brew install arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
 
-If you want to debug,
-
-    brew install screen
-    cp 98-kiibohd.rules /etc/udev/rules.d
-    udevadm control --reload-rules
-
 ### What's next
 
 Please see [[Configuration|Configuration]] to setup your keyboard.
