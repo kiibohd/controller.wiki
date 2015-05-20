@@ -61,12 +61,14 @@ In general, install the following packages
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
     brew tap larsimmisch/homebrew-avr
+    brew update
     brew install avr-binutils avr-gcc avr-libc
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
-    brew tap paxswill/homebrew-paxswill
-    brew install arm-none-eabi-binutils arm-none-eabi-gcc dfu-util
+    brew tap PX4/homebrew-px4
+    brew update
+    brew install gcc-arm-none-eabi-49 dfu-util
 
 ### What's next
 
