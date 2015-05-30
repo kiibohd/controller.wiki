@@ -1,5 +1,3 @@
-# Loading DFU Firmware
-
 This wiki describes how to load the kiibohd firmware using various OSs.
 In each case there is some setup required.
 Some OSs are friendlier than others to setup.
