@@ -25,7 +25,7 @@ If you want to build the bootloader, install the following
 
 If you want to debug,
 
-    sudo pacman -S --needed install screen
+    sudo pacman -S --needed screen
     cp 98-kiibohd.rules /etc/udev/rules.d
     udevadm control --reload-rules
 
