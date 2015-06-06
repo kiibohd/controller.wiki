@@ -15,7 +15,7 @@
   I am going to attempt to walk you on a step by step process on getting your
   personal layout. I am assuming that you know how to navigate the filesystem.
   If you do not know how to do this, then you may want to look at this
-  Youtube Videos. Just know that you don't need how to program or anything
+  [[https://www.youtube.com/watch?v=j8ZRWSVfuiU&list=PLrC-HcVNfULZxXqyiAVzck8fRMFQNNa8t][Youtube videos]]. Just know that you don't need how to program or anything
   fancy, but it is essential that you know how to change directories via
   the terminal.
 
@@ -28,9 +28,9 @@
   The very first thing that you ought to do is to setup your system.
   In the wikis you can find information on how to do this.
 
-  Linux Setup
-  Mac Setup
-  Windows Setup
+  [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Linux Setup]]
+  [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Mac Setup]]
+  [[https://github.com/kiibohd/controller/wiki/Windows-Setup][Windows Setup]]
 
   I have tried Ubuntu for Linux and OSX 10.10 for Mac. They both work well.
   However I have not tried compiling using Cygwin for Windows, please keep
