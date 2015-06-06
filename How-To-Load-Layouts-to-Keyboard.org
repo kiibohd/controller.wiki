@@ -29,7 +29,9 @@
   In the wikis you can find information on how to do this.
 
   [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Linux Setup]]
+
   [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Mac Setup]]
+
   [[https://github.com/kiibohd/controller/wiki/Windows-Setup][Windows Setup]]
 
   I have tried Ubuntu for Linux and OSX 10.10 for Mac. They both work well.
