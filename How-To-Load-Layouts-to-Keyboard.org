@@ -88,7 +88,7 @@
   files give you an idea on how to modify your layout.
 
   #+NAME: goat.kll
-  #+BEGIN_FILE
+  #+BEGIN_SRC
     Name = "Goat";
     Layout = "Standard";
     Version = "1";
@@ -140,10 +140,10 @@
     U"RALT" : U"RGUI";
     U"FUNCTION3" : layerShift( 1 );
     U"FUNCTION4" : U"RCTRL";
-  #+END_FILE
+  #+END_SRC
 
  #+NAME: goat1.kll
-  #+BEGIN_FILE
+  #+BEGIN_SRC
     Name = "Goat1";
     Layout = "Standard";
     Version = "0.1";
@@ -164,7 +164,7 @@
     U"0" : U"F10";
     U"MINUS" : U"F11";
     U"EQUAL" : U"F12";
-  #+END_FILE
+  #+END_SRC
 
   After you are done making your KLL files, go ahead and copy them into
   `controller/kll/layouts`.  Your command will be something like the following:
