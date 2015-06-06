@@ -14,3 +14,5 @@ looking at the setup page for your OS.
 [[Mac Setup|Mac Setup]]
 
 [[Linux Setup|Linux Setup]]
+
+[Adding Custom Layout To Keyboard](https://github.com/kiibohd/controller/wiki/How-To-Load-Layouts-to-Keyboard)
