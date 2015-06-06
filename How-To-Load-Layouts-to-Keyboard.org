@@ -87,6 +87,7 @@
   follow the next steps with your own KLL files. However, I hope that my
   files give you an idea on how to modify your layout.
 
+  This is my goat.kll file:
   #+NAME: goat.kll
   #+BEGIN_SRC
     Name = "Goat";
@@ -142,7 +143,8 @@
     U"FUNCTION4" : U"RCTRL";
   #+END_SRC
 
- #+NAME: goat1.kll
+  This is my goat1.kll file:
+  #+NAME: goat1.kll
   #+BEGIN_SRC
     Name = "Goat1";
     Layout = "Standard";
