@@ -78,11 +78,49 @@ $ ./swdLoad.bash
 The above script requires Ruby, Ruby serial port module, git, and a
 `/dev/buspirate` udev rule. If you need the serial port module then run
 
-    gem install serialport
-
-**TODO:** Add wiring diagram instead of looking through the mchck page.
+   gem install serialport libusb
 
 Additional Notes:
 
 * https://github.com/mchck/mchck/wiki/Getting-Started (See Bus-Pirate section)
 * https://wiki.archlinux.org/index.php/Bus_pirate
+
+### Cygwin - Bus Pirate
+
+As usual, Cygwin requires quite a bit more setup than Linux (or Mac).
+First, install the following Cygwin packages.
+
+* gcc-core
+* gcc-c++
+* ruby
+* rubygems
+* gmp
+* gmp-devel
+* make
+* autotools
+
+Next, install the Ruby gems.
+
+   gem install serialport libusb
+
+Now, plug in the Bus Pirate.
+Go to your device manager and locate the COMx port for the Bus Pirate and set the following.
+
+```
+Bits per second:   115200
+Data bits:         8
+Parity:            None
+Stop bits:         1
+Flow control:      None
+```
+
+Not the COMx number. For example, COM6 correlates to /dev/ttyS5 in Cygwin.
+
+Clone the programmer [git repository](https://github.com/mchck/programmer)
+
+Finally, ready to flash. Make sure to replace ttyS5 with your serial port.
+
+```bash
+programmer/flash.rb name=buspirate:dev=<serial port> <bootloader binary> <address>
+programmer/flash.rb name=buspirate:dev=/dev/ttyS5 kiibohd_bootloader.bin 0
+```
