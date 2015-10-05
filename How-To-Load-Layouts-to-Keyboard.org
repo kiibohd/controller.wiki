@@ -80,7 +80,7 @@
     cd ..
   #+END_SRC
 
- Fourth Step: Create Your KLL Files
+* Fourth Step: Create Your KLL Files
 
   We now need to create our configuration files. In this example I am making
   two files. My favorite animal is the goat. Hence, I am picking the
