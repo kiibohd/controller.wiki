@@ -29,7 +29,7 @@ If you want to debug,
     cp 98-kiibohd.rules /etc/udev/rules.d
     udevadm control --reload-rules
 
-If you don't know what to install, then install everything above. It won't hurt! :D
+If you don't know what to install, then install everything above. It won't hurt! :smiley: 
 
 ### Ubuntu
 
