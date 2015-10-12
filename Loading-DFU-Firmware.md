@@ -2,10 +2,10 @@ This wiki describes how to load the kiibohd firmware using various OSs.
 In each case there is some setup required.
 Some OSs are friendlier than others to setup.
 
-* [Windows](#Windows)
-* [Mac OSX](#Mac OSX)
-* [Linux](#Linux)
-* [Other](#Other)
+* [Windows](#windows)
+* [Mac OSX](#mac-osx)
+* [Linux](#linux)
+* [Other](#other)
 
 
 # Windows
