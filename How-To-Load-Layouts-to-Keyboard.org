@@ -77,7 +77,7 @@
   main directory:
 
   #+BEGIN_SRC
-    cd ..
+    cd ../..
   #+END_SRC
 
 * Fourth Step: Create Your KLL Files
