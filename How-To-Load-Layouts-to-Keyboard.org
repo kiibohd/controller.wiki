@@ -30,7 +30,7 @@
 
   [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Linux Setup]]
 
-  [[https://github.com/kiibohd/controller/wiki/Linux-Setup][Mac Setup]]
+  [[https://github.com/kiibohd/controller/wiki/Mac-Setup][Mac Setup]]
 
   [[https://github.com/kiibohd/controller/wiki/Windows-Setup][Windows Setup]]
 
