@@ -4,7 +4,7 @@ There are two main package managers for Mac command line programs - ports, and h
 
 Install git - http://git-scm.com/downloads
 
-Install python 3 (NOT 2) - https://www.python.org/downloads/
+Install python 3 (NOT 2) - https://www.python.org/downloads/ (or `brew install python3`)
 
 Install Xcode - https://itunes.apple.com/us/app/xcode/id497799835
 
