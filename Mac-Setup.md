@@ -50,7 +50,7 @@ Install homebrew - http://brew.sh/
 
 In general, install the following packages
 
-    brew install libusb
+    brew install cmake libusb
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
