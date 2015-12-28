@@ -18,7 +18,7 @@ looking at the setup page for your OS.
 
 Compilation
 * [[Building|Building]]
-* [[Configuration|Configuation]]
+* [[Configuration|Configuration]]
 
 Firmware
 * [[Loading DFU Firmware|Loading DFU Firmware]]
