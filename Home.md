@@ -1,18 +1,33 @@
 The Kiibohd Controller
 ======================
-**TODO:** Add general information about Kiibohd
+
+Kiibohd is a multi-mcu input device firmware, primarily for keyboards. It has been designed for both custom devices and protocol converters.
 
 Please give authors credit for modules used if you use in a distributed
 product :D
 
 
+Compiling on your own
+=====================
+
 If you would like to configure your own keyboard then please start by
 looking at the setup page for your OS.
+* [[Windows Setup|Windows Setup]]
+* [[Mac Setup|Mac Setup]]
+* [[Linux Setup|Linux Setup]]
 
-[[Windows Setup|Windows Setup]]
+Compilation
+* [[Building|Building]]
+* [[Configuration|Configuation]]
 
-[[Mac Setup|Mac Setup]]
+Firmware
+* [[Loading DFU Firmware|Loading DFU Firmware]]
+* [[Debugging|Debugging]]
 
-[[Linux Setup|Linux Setup]]
+Customization
+* [[KLL|KLL]]
+* [[Custom Keyboard using Teensy 3.0 3.1 3.2| Custom Keyboard using Teensy 3.0 3.1 3.2]]
+* [[Adding Custom Layout To Keyboard|How To Load Layouts to Keyboard]]
 
-[Adding Custom Layout To Keyboard](https://github.com/kiibohd/controller/wiki/How-To-Load-Layouts-to-Keyboard)
+Advanced Topics
+* [[Bootloader|Bootloader]]
