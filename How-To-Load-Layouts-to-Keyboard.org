@@ -74,25 +74,38 @@
   you have all the necessary tools when compiling for your layout.
 
   Assuming that you had no hiccups when compiling, let's go back to the project
-  main directory:
+  main directory that we cloned early on:
 
   #+BEGIN_SRC
-    cd ../..
+    cd ..
   #+END_SRC
 
 * Fourth Step: Create Your KLL Files
 
   We now need to create our configuration files. In this example I am making
-  two files. My favorite animal is the goat. Hence, I am picking the
-  arbitary name of goat.kll and goat1.kll on my files. Also, I am a Dvorak
-  user, so I will be remapping my keys to the Dvorak layout. I suggest to
+  two files. I am picking the arbitary name of myconfig.kll and myconfig1.kll on my files.
+  Also, since I am a Dvorak user, so I will be remapping my keys to the Dvorak layout. I suggest to
   follow the next steps with your own KLL files. However, I hope that my
   files give you an idea on how to modify your layout.
 
-  This is my goat.kll file:
-  #+NAME: goat.kll
+  First we need to change directory to the folder where we will store our layouts:
+  #+BEGIN_SRC bash
+    cd kll/layouts
+  #+END_SRC
+
+  Then we create will create our files. In this example I will create the file with `gedit`,
+  but feel free to use any other editor (gedit should open a GUI window to work in).
+  #+BEGIN_SRC bash
+    gedit myconfig.kll
+  #+END_SRC
+
+  NOTE: `gedit` comes in the default ubuntu installation. Other distros may have other GUI editors
+  like kate in Kubuntu. Just make sure to use a editor that you have and know how to use.
+
+  This is my myconfig.kll file:
+  #+NAME: myconfig.kll
   #+BEGIN_SRC
-    Name = "Goat";
+    Name = "Myconfig";
     Layout = "Standard";
     Version = "1";
     Author = "ricky.pz2";
@@ -145,10 +158,15 @@
     U"FUNCTION4" : U"RCTRL";
   #+END_SRC
 
-  This is my goat1.kll file:
-  #+NAME: goat1.kll
+  Create myconfig1.kll too:
+  #+BEGIN_SRC bash
+    gedit myconfig1.kll
+  #+END_SRC
+
+  This is my mycofig1.kll file:
+  #+NAME: myconfi1.kll
   #+BEGIN_SRC
-    Name = "Goat1";
+    Name = "Myconfig1";
     Layout = "Standard";
     Version = "0.1";
     Author = "ricky.pz2";
@@ -170,30 +188,26 @@
     U"EQUAL" : U"F12";
   #+END_SRC
 
-  After you are done making your KLL files, go ahead and copy them into
-  `controller/kll/layouts`.  Your command will be something like the following:
-  #+BEGIN_SRC bash
-    cp goat.kll goat1.kll /path/to/controller/kll/layouts/
-  #+END_SRC
-  Note that /path/to/controller is not the exact path, and it will vary with your
-  system.
-
 * Fifth Step: Second Compile - Your Files
 
   We are almost there. We need to compile a second time with our configuration
-  files. In order to do this, we need to go into the folder
-  `/path/to/controller/Keyboards`. In this folder you will see a file called
-  `infinity.bash`. We need to modify that file with the following:
-
-  First find the lines that reads:
-  #+BEGIN_SRC
-    DefaultMap="md1Overlay stdFuncMap"
-    PartialMaps[1]="hhkbpro2"
+  files. In order to do this, we need to go into the Keyboard folder in the project.
+  #+BEGIN_SRC bash
+    cd ../../Keyboards
   #+END_SRC
-  Change those lines to:
+
+  In this folder you will see a file called
+  `infinity.bash`. We need to modify the file with the following changes:
+
   #+BEGIN_SRC
-    DefaultMap="goat"
-    PartialMaps[1]="goat1"
+    #This line
+    DefaultMap="md1Overlay stdFuncMap"
+    #Changes too
+    DefaultMap="myconfig"
+    #Thi other line
+    PartialMaps[1]="hhkbpro2"
+    #Changes too
+    PartialMaps[1]="myconfig1"
   #+END_SRC
 
   PartialMaps[n] will map it to the layer number n, so in our example I am
@@ -202,13 +216,17 @@
   Now we can use this script to compile the our layouts. All you need to do is
   the following in the terminal:
   #+BEGIN_SRC bash
-    bash infinity.bash -f -o goat_layout
+    bash infinity.bash -f -o my_layout
   #+END_SRC
 
-  This will create a folder called `goat_layout`.  If you go inside it and look
-  you will see a file called `load`. This is the file that we use to load the
-  configuration into the keyboard.
+  This will create a folder called `my_layout`.
+  Let's go to the folder and see what is inside the folder with:
+  #+BEGIN_SRC bash
+    cd my_layout && ls -alF
+  #+END_SRC
 
+  You should see a file called `load`. This is the file that we use to load the
+  configuration into the keyboard.
 
 * Sixth Step: Load Layout to Infinity Keyboard
 
@@ -222,9 +240,5 @@
     bash load
   #+END_SRC
 
-  Your keyboard nows have your layout. You should be able to type right away the
+  Your keyboard now have your layout. You should be able to type right away the
   layout that you just created.
-
-* Seven Step: Enjoy Your Keyboard
-
-  Now enjoy your keyboard.
