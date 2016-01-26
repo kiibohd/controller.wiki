@@ -21,7 +21,7 @@ Unfortunately for us, [PJRC](http://pjrc.com) choose annoying names for all the 
 | 4   | A13  | 17  | B1   | 30  | C11  |
 | 5   | D7   | 18  | B3   | 31  | E0   |
 | 6   | D4   | 19  | B2   | 32  | B18  |
-| 7   | B1   | 20  | D5   | 33  | A4   |
+| 7   | D2   | 20  | D5   | 33  | A4   |
 | 8   | D3   | 21  | D6   |     |      |
 | 9   | C3   | 22  | C1   |     |      |
 | 10  | C4   | 23  | C2   |     |      |
