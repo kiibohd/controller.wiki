@@ -200,13 +200,13 @@
   `infinity.bash`. We need to modify the file with the following changes:
 
   #+BEGIN_SRC
-    #This line
+    #This line:
     DefaultMap="md1Overlay stdFuncMap"
-    #Changes too
+    #Changes to:
     DefaultMap="myconfig"
-    #Thi other line
+    #This other line:
     PartialMaps[1]="hhkbpro2"
-    #Changes too
+    #Changes to:
     PartialMaps[1]="myconfig1"
   #+END_SRC
 
