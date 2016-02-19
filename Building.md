@@ -14,7 +14,7 @@ $ cmake ..
 $ make
 ```
 
-**Note:** If you are using windows, please use "wincmake" instead of "make"
+**Note:** If you are using windows, please use "wincmake" instead of "cmake"
 
 Example output:
 
