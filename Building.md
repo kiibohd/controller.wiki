@@ -86,7 +86,7 @@ If you see "Build files have been written" then you are good. If you have errors
 
 ### NOTES:
 
-If you are on windows and get the following error, you have not setup wincmake correctly:
+If you are on Windows and get the following error, you have not setup wincmake correctly:
 
 ```bash
 $ make
@@ -107,6 +107,24 @@ make: *** [all] Error 2
 
 If you have already added the line to your `~/.bashrc` try restarting your
 cygwin shell. Please see [[Windows Setup|Windows Setup]]
+
+If you are on Windows and get these (or similar) errors:
+```
+Linking C executable kiibohd.elf
+../Lib/CMake/writer: line 6: $'\r': command not found
+../Lib/CMake/writer: line 8: $'\r': command not found
+: numeric argument required: exit: 127
+[100%] Chip usage for mk20dx256
+../Lib/CMake/sizeCalculator: line 9: $'\r': command not found
+../Lib/CMake/sizeCalculator: line 10: $'\r': command not found
+../Lib/CMake/sizeCalculator: line 11: syntax error near unexpected token `$'in\r''
+'./Lib/CMake/sizeCalculator: line 11: `case "$2" in
+CMakeFiles/SizeAfter.dir/build.make:49: recipe for target 'CMakeFiles/SizeAfter' failed
+make[2]: *** [CMakeFiles/SizeAfter] Error 2
+```
+You have to replace line endings to Unix like (without \r) in those files:
+Lib/CMake/writer and Lib/CMake/sizeCalculator, save them and run make again.
+This can be done e.g. in Notepad++, menu Edit - EOL Conversion - UNIX Format.
 
 Installing Firmware
 -------------------
