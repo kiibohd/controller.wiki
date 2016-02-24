@@ -3,6 +3,14 @@
 #+EMAIL: reddit.com/user/khalki
 #+STARTUP: align
 
+* Notes
+  Be aware that the following was tested with a standard layout of the
+  infinity 60% keyboard. Instructions may deviate if you are using the
+  infinity ergodox or the alphabet layout. Since I do not own this
+  variations, I can not provide notes on how to handle them. Contributions
+  with such notes are welcome.
+
+
 * After Building Your Keyboard
 
   So you finish soldering your keyboard.  You have plugged in your keyboard
@@ -50,6 +58,10 @@
 
   This will create a folder called `controller` on the directory that you are
   working on.
+
+  #+BEGIN_SRC
+    cd controller
+  #+END_SRC
 
 
 * Third Step: First Compile
@@ -186,6 +198,21 @@
     U"0" : U"F10";
     U"MINUS" : U"F11";
     U"EQUAL" : U"F12";
+    U"BACKSLASH" : U"DELETE";
+    U"BACKTICK" : U"INSERT";
+    U"Q" : U"PAGEDOWN";
+    U"W" : U"UP";
+    U"E" : U"PAGEUP":
+    U"R" : U"HOME";
+    U"F" : U"END";
+    U"P" : U"MUTE";
+    U"LBRACE" : U"VOLUMEDOWN";
+    U"RBRACE" : U"VOLUMEUP";
+    U"FUNCTION1" : U"RSHIFT";
+    U"FUNCTION2" : U"LCTRL";
+    U"RGUI" : U"RALT";
+    U"RALT" : U"RGUI";
+    U"FUNCTION4" : U"RCTRL";
   #+END_SRC
 
 * Fifth Step: Second Compile - Your Files
