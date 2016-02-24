@@ -205,9 +205,9 @@
     U"E" : U"PAGEUP":
     U"R" : U"HOME";
     U"F" : U"END";
-    U"P" : U"MUTE";
-    U"LBRACE" : U"VOLUMEDOWN";
-    U"RBRACE" : U"VOLUMEUP";
+    U"P" : CONS"MUTE";
+    U"LBRACE" : CONS"VOLUMEDOWN";
+    U"RBRACE" : CONS"VOLUMEUP";
     U"FUNCTION1" : U"RSHIFT";
     U"FUNCTION2" : U"LCTRL";
     U"RGUI" : U"RALT";
