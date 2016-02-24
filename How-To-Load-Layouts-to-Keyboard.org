@@ -4,11 +4,11 @@
 #+STARTUP: align
 
 * Notes
-  Be aware that the following was tested with a standard layout of the
+  Be aware that the following was tested with a standard version of the
   infinity 60% keyboard. Instructions may deviate if you are using the
-  infinity ergodox or the alphabet layout. Since I do not own this
+  infinity ergodox or the alphabet layouts. Since I do not own this
   variations, I can not provide notes on how to handle them. Contributions
-  with such notes are welcome.
+  with notes on how to handle them are welcome.
 
 
 * After Building Your Keyboard
