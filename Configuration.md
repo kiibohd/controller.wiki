@@ -8,6 +8,7 @@ configurations (for different microcontrollers) at the same time.  The
 following sections explain in detail what each CMakeLists.txt configuration
 option does and what you can change it to. However, it is possible to
 configure each of these options using the `-D` command line flag.
+Or editing it in CMakeLists.txt.
 
 For example, to build the Infinity Keyboard default configuration:
 
