@@ -6,9 +6,9 @@ CMake Info
 One of the big benefits of using CMake is the ability to build multiple
 configurations (for different microcontrollers) at the same time.  The
 following sections explain in detail what each CMakeLists.txt configuration
-option does and what you can change it to. However, it is possible to
-configure each of these options using the `-D` command line flag.
-Or editing it in CMakeLists.txt.
+option does and what you can change it to.
+
+It is possible to configure each of these options using the `-D` command line flag or by editing it in CMakeLists.txt.
 
 For example, to build the Infinity Keyboard default configuration:
 
@@ -31,7 +31,7 @@ any parameters.
 Selecting Microcontroller
 -------------------------
 
-This is where you select the chip you want to compile for.  The build system
+This is where you select the chip you want to compile for. The build system
 will automatically select the compiler needed to compile for your chip.
 
 Open up CMakeLists.txt in your favourite text editor. You are looking for:
@@ -66,7 +66,7 @@ Selecting Modules
 > WARNING: Not all modules are compatible, and some modules may have
 > dependencies on other modules.
 
-This is where the options start getting interesting.  The Kiibohd Controller
+This is where the options start getting interesting. The Kiibohd Controller
 is designed around a set of 4 types of modules that correspond to different
 functionality:
 
@@ -75,30 +75,28 @@ functionality:
 - Output Module
 - Debug Module
 
-The Scan Module is where the most interesting stuff happens. These modules
-take in "keypress data".  A converter Scan Module will interpret a protocol
-into key press/releases.  A matrix Scan Module may inherit from the matrix
-module to scan keypress from a matrix This module just has to give
-press/release codes, but does have some callback control to other modules
-depending on the lifecycle for press/release codes (this can be very
-complicated depending on the protocol).  Each Scan Module has it's own default
-keymap/modifier map. (TODO recommend keymap changing in the Macro Module).
+The **Scan Module** is where the most interesting (or hardware) stuff happens. These modules
+take in "keypress data".
+- A converter Scan Module will interpret a protocol into key press/releases.
+- A matrix Scan Module may inherit from the matrix module to scan keypress from a matrix.
 
-Some scan modules have very specialized hardware requirements, each module
-directory should have at least a link to the needed parts and/or schematics
-(TODO!).
+This module just has to give press/release codes, but does have some callback control to other modules, 
+depending on the lifecycle for press/release codes (this can be very complicated depending on the protocol).
+Each Scan Module has it's own default keymap/modifier map. (TODO recommend keymap changing in the Macro Module).
 
-The Macro Module takes care of the mapping of the key press/release code into
+> Some scan modules have very specialized hardware requirements, each module directory should have at least a link to the needed parts and/or schematics (TODO!).
+
+The **Macro Module** takes care of the mapping of the key press/release code into
 an Output (USB) scan code.  Any layering, macros, keypress
 intelligence/reaction is done here.
 
-The Output Module is the module dealing with output from the microcontroller.
+The **Output Module** is the module dealing with output from the microcontroller.
 Currently USB is the only output protocol.  Different USB output
 implementations are available, pjrc being the safest/least featureful one.
 Debug capabilities may depend on the module selected.
 
-The Debug Module enables various things like the Teensy LED on errors, debug
-terminal output.  (TODO get true UART working in avr, not just arm)
+The **Debug Module** enables various things like the Teensy LED on errors, debug
+terminal output. (TODO get true UART working in avr, not just arm)
 
 Open up CMakeLists.txt in your favourite text editor.  Look for:
 
@@ -132,7 +130,7 @@ set(  DebugModule "full"
 ```
 
 Look at each module individually for it's requirements. There is
-chip/architecture dependency checking but some permutations of modules may not
+chip/architecture dependency checking, but some permutations of modules may not
 be tested/compile.
 
 There are also CMake options for temporarily selecting modules. But it's
