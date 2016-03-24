@@ -1,8 +1,15 @@
 For a complete reference, please read the kll spec pdf, downloadable [here](https://input.club/kll).
+
 Version 0.3d is the current one.
+
 This here is just a short practical guide. These topics are the advanced features of the software.
 
-**Layouts**
+
+# Macros
+
+# Sequences
+
+# Layouts
 As we know the base layout is defined in defaultMap.kll.
 We need a key binding that will let us use a new 2nd layout.
 To add it, put 2 lines in defaultMap.kll, for example:
@@ -20,7 +27,16 @@ PartialMaps[1]="layer2"
 ```
 If you use a define for CMake or edit CMakeLists.txt search for PartialMaps parameter.
 
-**Macros**
 
-**Sequences**
+# Capabilities
 
+**TODO**
+
+in defaultMap.kll
+```
+action1 => CustomAction_usbCode_capability( usbCode : 1 );  # Single 8-bit argument
+```
+use example, in another kll
+```
+U"A" : action1(0x04);
+```
