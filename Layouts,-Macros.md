@@ -2,7 +2,7 @@ For a complete reference, please read the kll spec pdf, downloadable [here](http
 
 Version 0.3d is the current one.
 
-This here is just a short practical guide. These topics are the advanced features of the software.
+This here is just a short, practical guide. These topics are the advanced features of the software.
 
 **TODO and WIP..**
 
