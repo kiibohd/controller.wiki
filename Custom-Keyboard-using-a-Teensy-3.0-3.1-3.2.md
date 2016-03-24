@@ -219,6 +219,5 @@ S is the prefix for Scan Codes and U is the prefix for USB codes.
 
 Once you've defined the full `defaultMap.kll` you should have a basic keyboard ready to go :D 
 
-# Layers - TODO
-
-# Macros - TODO
+# Layers, advanced
+More advanced topics like Macros, Layers etc. are covered in next wiki page: [[Layouts, Macros|Layouts, Macros]].
