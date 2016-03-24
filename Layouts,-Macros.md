@@ -6,6 +6,7 @@ This here is just a short practical guide. These topics are the advanced feature
 
 
 # Macros
+Macros let you execute a combination of keys. For example Ctrl-C or Alt-F5 
 
 # Sequences
 
@@ -27,6 +28,24 @@ PartialMaps[1]="layer2"
 ```
 If you use a define for CMake or edit CMakeLists.txt search for PartialMaps parameter.
 
+You can have a lot of layers this way. But the number of "Function" keys is limited to 16.
+
+So for example having a 3rd layer you would have a new file layer3.kll and define
+```
+PartialMaps[2]="layer3"
+```
+and then have a binding to 
+```
+S0xF2 : U"Function2"
+"Function2" : layerLock(2);
+```
+and so on.
+
+Layer numbers start from 0. But 0 is the default layer from defaultMap.kll which is the fall back layer if a key is not redefined in any later file like layer2.kll.
+
+There are other possible Function1 key **behaviours**:
+* layerLock(1) - this will act as a toggle. first press will turn on 2nd layer 
+* 
 
 # Capabilities
 
