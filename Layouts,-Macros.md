@@ -27,7 +27,7 @@ So for example write a word 'Cool', or 'download' or even a password.
 U"F1" : 'Cool';
 U"F2" : 'download';
 ```
-Or execute your frequently used key combination e.g.
+Or execute your frequently used key combination.
 You can also mix uses of sequences and macros at once.
 ```
 U"F3" : 'make', U"Enter";
