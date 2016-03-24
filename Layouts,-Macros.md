@@ -22,7 +22,19 @@ will have them on F1, F2, F3 keys (e.g. could be on 2nd layer).
 # Sequences
 Sequences let you execute key presses one after another.
 
-So for example write a word 'cool', or
+So for example write a word 'Cool', or 'download' or even a password.
+```
+U"F1" : 'Cool';
+U"F2" : 'download';
+```
+Or execute your frequently used key combination e.g.
+You can also mix uses of sequences and macros at once.
+```
+U"F3" : 'make', U"Enter";
+U"F4" : U"F2", U"Home", U"_", U"Enter";
+```
+so F3 will now type make and press Enter. .
+
 
 Sequences (and Macros too) can also work as **triggers**.
 
