@@ -43,9 +43,11 @@ E.g. a sequence of Ctrl press and then Alt, could do something, like e.g. change
 U"Ctrl", U"Alt" : layerLock(1);
 ```
 
-# Layouts
-As we know the base layout is defined in defaultMap.kll.
-We need a key binding that will let us use a new 2nd layout.
+# Layers
+As we know the base layer is defined in defaultMap.kll.
+
+Let's have a new layer now.
+We need a key binding that will let us use the new 2nd layer.
 To add it, put 2 lines in defaultMap.kll, for example:
 ```
 S0xF1 : U"Function1"
