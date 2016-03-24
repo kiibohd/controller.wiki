@@ -44,8 +44,13 @@ and so on.
 Layer numbers start from 0. But 0 is the default layer from defaultMap.kll which is the fall back layer if a key is not redefined in any later file like layer2.kll.
 
 There are other possible Function1 key **behaviours**:
-* layerLock(1) - this will act as a toggle. first press will turn on 2nd layer 
-* 
+* layerLock(1) - This will act as a on/off toggle. First press will turn on 2nd layer, next press will turn it off.
+* layerShift(1) - Access the 2nd layer when this key is being held. If released, it goes back to default.
+* layerLatch(1) - When pressed will enable 2nd layer for the next key. After that press it goes back to default.
+* layerRotate(0) - This will cycle through all available layers (for only 2 it works just as layerLock). (0) goes to next layer, (1) to previous (i.e. this is not the layer number-1 as before).
+
+I should also mention that layers are stacked.
+So, if you press layerLock(1) and then layerLock(2), you'll access keys from 3rd layer, and if not found then from 2nd, then if not found, from defaultMap. If you press layerLock(2), it will turn off 3rd layer (remove it from stack) and go back to 2nd layer, until you press layerLock(1).
 
 # Capabilities
 
