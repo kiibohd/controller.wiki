@@ -24,6 +24,13 @@ Sequences let you execute key presses one after another.
 
 So for example write a word 'cool', or
 
+Sequences (and Macros too) can also work as **triggers**.
+
+E.g. a sequence of Ctrl press and then Alt, could do something, like e.g. change to layer 2.
+```
+U"Ctrl", U"Alt" : layerLock(1);
+```
+
 # Layouts
 As we know the base layout is defined in defaultMap.kll.
 We need a key binding that will let us use a new 2nd layout.
