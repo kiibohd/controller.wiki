@@ -9,7 +9,7 @@ This here is just a short, practical guide. These topics are the advanced featur
 # Macros
 Macros let you execute a combination of keys and are defined with + sign.
 
-For example to have Ctrl-C, Alt-F5, Ctrl-Alt-Delete, on F1,F2,F3 (2nd layer) those lines are needed in that layers kll file:
+For example to have Ctrl-C, Alt-F5, Ctrl-Alt-Delete, on F1,F2,F3 (on 2nd layer) those lines are needed in that layer's kll file:
 ```
 U'F1' : U"Ctrl" + U"C";
 U'F2' : U"Alt" + U"F5";
