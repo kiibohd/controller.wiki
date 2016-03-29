@@ -28,6 +28,7 @@ Customization
 * [[KLL|KLL]]
 * [[Custom Keyboard using Teensy 3.0 3.1 3.2|Custom Keyboard using a Teensy 3.0 3.1 3.2]]
 * [[Adding Custom Layout To Keyboard|How To Load Layouts to Keyboard]]
+* [[Layers, Macros|Layers, Macros]]
 
 Advanced Topics
 * [[Bootloader|Bootloader]]
