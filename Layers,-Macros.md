@@ -9,15 +9,12 @@ This here is just a short, practical guide. These topics are the advanced featur
 # Macros
 Macros let you execute a combination of keys and are defined with + sign.
 
-For example Ctrl-C, Alt-F5, Ctrl-Alt-Delete etc.
-
-So to have earlier examples in kll (e.g. in file for 2nd layer):
+For example to have Ctrl-C, Alt-F5, Ctrl-Alt-Delete, on F1,F2,F3 (2nd layer) those lines are needed in that layers kll file:
 ```
 U'F1' : U"Ctrl" + U"C";
 U'F2' : U"Alt" + U"F5";
 U'F3' : U"Ctrl" + U"Alt" + U"Delete";
 ```
-Now we will have them on F1, F2, F3 keys.
 
 # Sequences
 Sequences let you execute key presses one after another.
@@ -33,7 +30,7 @@ You can also mix uses of sequences and macros at once.
 U"F3" : 'make', U"Enter";
 U"F4" : U"F2", U"Home", U"_", U"Enter";
 ```
-so F3 will now type make and press Enter. .
+so F3 will now type make and press Enter.
 
 
 Sequences (and Macros too) can also work as **triggers**.
