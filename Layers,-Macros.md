@@ -7,17 +7,17 @@ This here is just a short, practical guide. These topics are the advanced featur
 **TODO and WIP..**
 
 # Macros
-Macros let you execute a combination of keys. For example Ctrl-C, Alt-F5, Ctrl-Alt-Delete etc.
+Macros let you execute a combination of keys and are defined with + sign.
 
-You can define them with + sign.
+For example Ctrl-C, Alt-F5, Ctrl-Alt-Delete etc.
 
-So to have earlier examples in kll
+So to have earlier examples in kll (e.g. in file for 2nd layer):
 ```
 U'F1' : U"Ctrl" + U"C";
 U'F2' : U"Alt" + U"F5";
 U'F3' : U"Ctrl" + U"Alt" + U"Delete";
 ```
-will have them on F1, F2, F3 keys (e.g. could be on 2nd layer).
+Now we will have them on F1, F2, F3 keys.
 
 # Sequences
 Sequences let you execute key presses one after another.
