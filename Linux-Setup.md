@@ -47,7 +47,7 @@ If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install th
 
 If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
 
-    sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi dfu-util
+    sudo apt-get install binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi dfu-util
 
 If you want to build the bootloader, install the following
 
