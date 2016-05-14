@@ -22,7 +22,7 @@ Run `sudo port selfupdate` to update the list of port packages
 
 In general, install the following packages
 
-    sudo port install libusb
+    sudo port install cmake libusb
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
