@@ -202,7 +202,7 @@
     U"BACKTICK" : U"INSERT";
     U"Q" : U"PAGEDOWN";
     U"W" : U"UP";
-    U"E" : U"PAGEUP":
+    U"E" : U"PAGEUP";
     U"R" : U"HOME";
     U"F" : U"END";
     U"P" : CONS"MUTE";
