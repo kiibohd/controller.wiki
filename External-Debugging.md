@@ -42,11 +42,57 @@ Once you're sure you've cable everything up correctly, it shouldn't matter which
  
 **Don't mix up +5V and Gnd/Vss**
 
-*
 
 # Firmware Setup
 
-TODO
+*This part is a bit more involved*
+
+There are a few ways to configure CMake, but for simplicity I'm going to use the [Keyboard Build Scripts](https://github.com/kiibohd/controller/tree/master/Keyboards) as a base.
+
+I'll be using [ergodox.bash](https://github.com/kiibohd/controller/blob/master/Keyboards/ergodox.bash) as the example. But this will apply to all other keyboards as well.
+
+## CMake Configuration
+
+Only one variable you need to change in `ergodox.bash`.
+```bash
+OutputModule="usbMuxUart"
+```
+
+For convenience you can also add `remote_reload` to your DefaultMap, this enables jumping to the bootloader from the cli. Very convenient for debugging, though a security hazard to leave on by default.
+
+## USB Debug Modes
+
+This part is optional, but highly recommended if you're trying to debug OS/USB related issues. If you're trying to gather data for a GitHub Issue/Support Request, definitely do this.
+
+[usb_dev.c](https://github.com/kiibohd/controller/blob/master/Output/pjrcUSB/arm/usb_dev.c)
+
+There are two different commented out defines in this file. One of them can be uncommented without any issues, the other, you have to be careful (i.e. don't do it unless you're *really* digging deep into the USB code and don't mind possible firmware race condition crashes).
+
+### Safe to Uncomment
+
+```C
+//#define UART_DEBUG_UNKNOWN 1
+```
+to
+```C
+#define UART_DEBUG_UNKNOWN 1
+```
+
+### Less Safe to Uncomment
+```C
+//#define UART_DEBUG_UNKNOWN 1
+```
+to
+```C
+#define UART_DEBUG_UNKNOWN 1
+```
+
+## Building Firmware
+
+No you should be able to run the `ergodox.bash` script and the firmware will be configured with the CLI mirrored on both the USB virtual serial port and Serial Port/UART (there's also another UART only module, but that's for super serious issues and chip bringup).
+
+When the serial port is muxed with the UART it will be noticeably slower even when accessing through USB. This, however, should not affect performance of any other keyboard functions. Really, it's just because the UART is slow, running at 115200 baud.
+
 
 # CLI Setup
 
