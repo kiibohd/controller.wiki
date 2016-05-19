@@ -80,11 +80,11 @@ to
 
 ### Less Safe to Uncomment
 ```C
-//#define UART_DEBUG_UNKNOWN 1
+//#define UART_DEBUG 1
 ```
 to
 ```C
-#define UART_DEBUG_UNKNOWN 1
+#define UART_DEBUG 1
 ```
 
 ## Building Firmware
