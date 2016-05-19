@@ -23,6 +23,8 @@ Compilation
 Firmware
 * [[Loading DFU Firmware|Loading DFU Firmware]]
 * [[Debugging|Debugging]]
+* [[External Debugging|External Debugging]]
+
 
 Customization
 * [[KLL|KLL]]
