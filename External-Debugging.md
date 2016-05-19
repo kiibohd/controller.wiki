@@ -1,4 +1,4 @@
-If there are more serious issues with the firmware, or you're trying to debug USB related issues (which prevents you from looking at the USB Virtual Serial Port). Otherwise, just use the [Virtual Serial Port](https://github.com/kiibohd/controller/wiki/Debugging).
+If there are more serious issues with the firmware, or you're trying to debug USB related issues (which prevents you from looking at the USB Virtual Serial Port). Otherwise, just use the [[Virtual Serial Port|Debugging]].
 
 However, to use the external debugging you need some additional tools. And perhaps some minor soldering.
 
@@ -34,12 +34,15 @@ Next you'll need to connect everything together.
   * Tx and Rx need to be swapped. This is because it's from the perspective of that device. Don't worry if you mix this up, you can just swap later.
 3. Either solder header pins or wires to the keyboard pcb for the required pins
 4. Connect the breakout cable to the keyboard pcb
+  * NOTE: Only connect the +5V *IF* you are using a USB to Serial + Serial to UART adapter. The Serial to UART adapter needs to be powered which is why it's necessary. Otherwise you may run into issues rebooting the keyboard even after unplugging USB.
 5. Plug in keyboard USB connector to computer
 6. Plug in USB to UART adapter USB to computer (possibly second computer depending on what you're testing)
 
 Once you're sure you've cable everything up correctly, it shouldn't matter which order you do the steps.
  
 **Don't mix up +5V and Gnd/Vss**
+
+*
 
 # Firmware Setup
 
@@ -97,5 +100,23 @@ If stuff is hard to read (you have a dumb colour scheme):
 ## Bus Pirate
 
 The Bus Pirate requires a bit of extra setup (mostly due to all the extra functionality it has).
+Each step below is follow by the command. Press enter after each command.
 
-TODO
+* Enable UART mode
+  * m
+* Set baud rate to 115200
+  * 3
+* 8 bit and no parity
+  * Enter
+* 1 Stop bit
+  * Enter
+* Receive polarity Idle 1
+  * Enter
+* Open drain (H=Hi-Z, L=GND)
+  * Enter
+* Set to transparent bridge
+  * (1)
+* Confirm yes
+  * y
+
+Now your serial port session will be displaying the Kiibohd CLI as long as everything has worked so far, and the firmware isn't hung. A quick test is to press the flash button on the back of the pcb, the bootloader will display a message (NOTE: This doesn't work on the Infinity 60%).
