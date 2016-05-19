@@ -14,6 +14,8 @@ Here's a list of tools needed, with a list of possible options.
 * Breakout Cable
   * https://www.sparkfun.com/products/9556
 
+One additional benefit of getting a Bus Pirate over the other options is that you'll now have a tool capable of flashing the bootloader! The other options can be a bit easier to setup or you may have parts like them just sitting around.
+
 # Hardware Setup
 
 You'll need to connect the USB to UART adapter. This will require locating 4 pins on the PCB.
@@ -31,13 +33,69 @@ Next you'll need to connect everything together.
   * Vss is often called Gnd
   * Tx and Rx need to be swapped. This is because it's from the perspective of that device. Don't worry if you mix this up, you can just swap later.
 3. Either solder header pins or wires to the keyboard pcb for the required pins
+4. Connect the breakout cable to the keyboard pcb
+5. Plug in keyboard USB connector to computer
+6. Plug in USB to UART adapter USB to computer (possibly second computer depending on what you're testing)
 
-TODO
+Once you're sure you've cable everything up correctly, it shouldn't matter which order you do the steps.
+ 
+**Don't mix up +5V and Gnd/Vss**
 
 # Firmware Setup
 
 TODO
 
 # CLI Setup
+
+As usual each OS will have different instructions.
+
+Unless you have setup differently the default serial settings are (both the keyboard and bus pirate):
+* 115200 baud
+* 8 data bits
+* No parity
+* 1 stop bit
+
+### Linux
+
+I generally like to use `screen` for serial ports on Linux, and it's the easiest to configure.
+What you are looking for is something like `/dev/ttyUSB0`.
+
+```bash
+screen /dev/ttyUSB0 115200 8N1
+```
+
+You may need root privileges if you haven't setup udev rules for the device.
+To exit, just kill the screen session. Ctrl+a, then k, then y. 
+
+### Mac OS X
+
+Screen is also available on Mac OS X through services such as Macports and Brew. I believe you'll be looking for something like `/dev/tty.<usb something>`. Afaik, this is not very predictable.
+
+```bash
+screen /dev/tty.usbsomething 115200 8N1
+```
+
+To exit, just kill the screen session. Ctrl+a, then k, then y.
+
+### Windows
+
+Sadly `screen` doesn't work well with serial ports under Windows, so I recommend [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
+
+Check which COM port the virtual serial port has been assigned to: `Device Manager->Ports (COM & LPT)->Teensy USB Serial`. In brackets it will say which COM port (e.g. COM3)
+
+putty works well when using DTR/DSR or RTS/CTS flow control.
+
+| Setting         | Value                                 |
+| --------------- | ------------------------------------- |
+| Connection type | Serial                                |
+| Serial line     | Your COM port, e.g. COM3              |
+| Speed           | 15200                                 |
+
+If stuff is hard to read (you have a dumb colour scheme):
+`Category->Window->Colours->Use system color`.  That seems to make text at least readable.
+
+## Bus Pirate
+
+The Bus Pirate requires a bit of extra setup (mostly due to all the extra functionality it has).
 
 TODO
