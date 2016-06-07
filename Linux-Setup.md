@@ -51,7 +51,7 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
 
 If you want to build the bootloader, install the following
 
-    sudo apt-get install ruby   
+    sudo apt-get install ruby ruby-dev
     sudo gem install serialport
 
 If you want to debug, install
