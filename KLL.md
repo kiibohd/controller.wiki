@@ -1,4 +1,4 @@
-Currently, the only way to define kebyoard layouts is using [KLL](http://input.club/kll), the Keyboard Layout Language.
+Currently, the only way to define keyboard layouts is using [KLL](http://input.club/kll), the Keyboard Layout Language.
 
 > KLL outlines a complex keymapping scheme for custom keyboard firmware.
 It is based upon the concept of trigger:result pairs and ways to configure both parts of the pair (input and output).
