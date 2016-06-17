@@ -1,6 +1,4 @@
-This wiki describes how to load the kiibohd firmware using various OSs.
-In each case there is some setup required.
-Some OSs are friendlier than others to setup.
+This page describes how to load the kiibohd firmware on to your keyboard using various OSs.
 
 * [Windows](#windows)
 * [Mac OSX](#mac-osx)
@@ -10,20 +8,22 @@ Some OSs are friendlier than others to setup.
 
 # Windows
 
-## First Time - Driver Installation
+### Step 1: Driver Installation
 
 **REQUIRED FILES:**
-* Windows DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source          code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
+* Download and install the Windows Kii-DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
+**NOTE:** This is not the same as the DFU loader utility. It includes extra files for Windows. If you choose to download DFU loader only you will only have access to the CLI command line.
+
 * Zadig USB Driver - (http://zadig.akeo.ie/)
 
 **INSTRUCTIONS:**
+* Download and install both utilities. **DO NOT INSTALL THE ZADIG DRIVER YET**
 * Plug in keyboard.
 * Enter DFU Flash Mode (e.g. press flash button), the debug led will turn on.
+  **Note:** The firmware now supports a special key that can be assigned to a button on the keyboard to enter Flash Mode. In older keyboards the firmware may not have this capability UNTIL you re-flash it with the latest firmware.
 * Install the Zadig USB Driver - Make sure to select `WinUSB` and `Kiibohd DFU Bootloader`.
 
 ![](https://i.imgur.com/2j6hcOi.jpg)
-
-* Download and install the Windows DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
 
 
 ## Loading Firmware
