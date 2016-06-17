@@ -11,7 +11,7 @@ This page describes how to load the kiibohd firmware on to your keyboard using v
 ### Step 1: Driver Installation
 
 **REQUIRED FILES:**
-* Download and install the Windows Kii-DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
+* Download and unzip the Windows Kii-DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
 **NOTE:** This is not the same as the DFU loader utility. It includes extra files for Windows. If you choose to download DFU loader only you will only have access to the CLI command line.
 
 * Zadig USB Driver - (http://zadig.akeo.ie/)
@@ -30,7 +30,7 @@ This page describes how to load the kiibohd firmware on to your keyboard using v
 
 * Plug in the keyboard.
 * Enter DFU Flash Mode (e.g. press flash button), the debug led will turn on.
-* Run the kii-dfu program.
+* Run the kii-dfu program (not dfu-util).
 * Click `List Devices` to see if you were successful installing the driver.
 
 
@@ -44,7 +44,7 @@ This page describes how to load the kiibohd firmware on to your keyboard using v
 ![](https://i.imgur.com/tvVYh73.png)
 
 
-* Select the `.dfu.bin` file that you generated (either from the [configurator](http://configurator.input.club) or compiling yourself). 
+* Select the `.dfu.bin` file that you generated (either from the [configurator](http://configurator.inputclub.com) or compiling yourself). 
 
 ![](https://i.imgur.com/agvPPYk.png)
 
