@@ -24,7 +24,7 @@ Firmware
 * [[Loading DFU Firmware|Loading DFU Firmware]]
 * [[Debugging|Debugging]]
 * [[External Debugging|External Debugging]]
-
+* [[Reporting Issues|Reporting Issues]]
 
 Customization
 * [[KLL|KLL]]
