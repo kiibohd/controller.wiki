@@ -74,6 +74,7 @@ dmesg shows various system events, such as when USB devices are connected and dr
 lsusb shows which all the currently connected USB devices on the system. The example below shows only one device, but please include the full output when reporting. Include both the short-form and long-form. sudo gives a bit more information on the long-form/verbose output that is useful. Don't worry about the Report Descriptors being UNAVAILABLE.
 
 
+### lsusb
 `lsusb`
 ```bash
 Bus 006 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
@@ -99,7 +100,7 @@ Bus 003 Device 002: ID 5332:1300
 Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
 
-### lsusb
+
 `sudo lsusb -vvv`
 
 ```bash
