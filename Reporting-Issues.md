@@ -327,6 +327,28 @@ Device Status:     0x0000
   (Bus Powered)
 ```
 
+### udev
+
+While also useful for debugging udev rules, you can also use the udev monitor to determine when devices are attached and initialized. Below is an example of the flash/bootloader jump button being pressed.
+
+`sudo udevadm monitor --kernel --udev`
+
+```bash
+monitor will print the received events for:
+UDEV - the event which udev sends out after rule processing
+KERNEL - the kernel uevent
+
+KERNEL[100908.330958] remove   /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
+KERNEL[100908.331118] remove   /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3 (usb)
+UDEV  [100908.332526] remove   /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
+UDEV  [100908.345424] remove   /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3 (usb)
+KERNEL[100908.618268] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3 (usb)
+KERNEL[100908.618574] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
+UDEV  [100908.637199] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3 (usb)
+UDEV  [100908.638837] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
+```
+
+
 ## macOS
 
 TODO
