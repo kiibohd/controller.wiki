@@ -348,6 +348,57 @@ UDEV  [100908.637199] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4
 UDEV  [100908.638837] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
 ```
 
+You can also print out the environment view, which will show you the information that udev has queried about the device at each stage.
+
+`sudo udevadm monitor --kernel --udev --environment`
+
+```bash
+KERNEL[101543.258967] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0 (usb)
+ACTION=add
+DEVPATH=/devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3/3-12.4.3:1.0
+DEVTYPE=usb_interface
+INTERFACE=255/255/255
+MODALIAS=usb:v0403p6001d0600dc00dsc00dp00icFFiscFFipFFin00
+PRODUCT=403/6001/600
+SEQNUM=5763
+SUBSYSTEM=usb
+TYPE=0/0/0
+
+UDEV  [101543.282830] add      /devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3 (usb)
+ACTION=add
+BUSNUM=003
+DEVNAME=/dev/bus/usb/003/019
+DEVNUM=019
+DEVPATH=/devices/pci0000:00/0000:00:14.0/usb3/3-12/3-12.4/3-12.4.3
+DEVTYPE=usb_device
+DRIVER=usb
+ID_BUS=usb
+ID_FOR_SEAT=usb-pci-0000_00_14_0-usb-0_12_4_3
+ID_MODEL=FT232R_USB_UART
+ID_MODEL_ENC=FT232R\x20USB\x20UART
+ID_MODEL_FROM_DATABASE=FT232 Serial (UART) IC
+ID_MODEL_ID=6001
+ID_PATH=pci-0000:00:14.0-usb-0:12.4.3
+ID_PATH_TAG=pci-0000_00_14_0-usb-0_12_4_3
+ID_REVISION=0600
+ID_SERIAL=FTDI_FT232R_USB_UART_A50449P0
+ID_SERIAL_SHORT=A50449P0
+ID_USB_INTERFACES=:ffffff:
+ID_VENDOR=FTDI
+ID_VENDOR_ENC=FTDI
+ID_VENDOR_FROM_DATABASE=Future Technology Devices International, Ltd
+ID_VENDOR_ID=0403
+MAJOR=189
+MINOR=274
+PRODUCT=403/6001/600
+SEQNUM=5762
+SUBSYSTEM=usb
+TAGS=:seat:uaccess:
+TYPE=0/0/0
+USEC_INITIALIZED=101543266331
+```
+
+
 
 ## macOS
 
