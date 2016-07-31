@@ -41,6 +41,8 @@ is correct:
 
 ### Serial Drivers
 
+**Note** Skip this step if you are using Windows 10 or higher, driver is installed automatically.
+
 Install the [PJRC Virtual Serial Port Driver](http://pjrc.com/teensy/serial_install.exe). This is necessary to communicate with the keyboards virtual terminal. It is not needed to build, but can be very helpful in debugging.
 
 Next, install the compiler(s) you want.
