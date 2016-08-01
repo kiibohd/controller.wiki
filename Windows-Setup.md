@@ -1,3 +1,12 @@
+# Windows 10+ - Windows Subsystem for Linux
+
+This makes it easy, follow the instructions for [Ubuntu Linux](https://github.com/kiibohd/controller/wiki/Linux-Setup#ubuntu).
+
+All Linux steps apply. **Except **when it comes to DFU and loading the firmware onto the keyboard.
+
+
+# Windows 10 and Lower - Cygwin
+
 Building on Windows should be fine for 99% of users, but takes a bunch of
 work to setup (because Windows is a crappy dev environment). Cygwin is
 currently required along with some non-Cygwin compilers and utilities (because
@@ -11,7 +20,7 @@ Bytes or the bootloader will not work. Things will likely break if there are
 and have programming knowledge, I will accept patches to fix any issues
 regarding spaces in paths.
 
-### Cygwin
+## Cygwin
 
 First make sure Cygwin is installed - http://www.cygwin.com/ - 32bit or 64bit
 is fine. Make sure the following are installed:
@@ -29,17 +38,24 @@ is fine. Make sure the following are installed:
 Please note, I use cygwin term exclusively for any command line options.
 Unless mentioned otherwise, use it.  Do NOT use CMD or Powershell.
 
-### CMake
+## CMake
 
 Also install the [Windows version of CMake](http://cmake.org/cmake/resources/software.html)
 (3+ is ideal) - Select "Do not add CMake to system PATH".  This is in addition
 to the Cygwin version. This is an easier alternative to installing another C
-compiler.  Add the following line to your .bashrc, making sure the CMake path
+compiler.  Add the following lines to your .bashrc, making sure the CMake path
 is correct:
 
-    echo "alias wincmake=\"PATH='/cygdrive/c/Program Files (x86)/CMake'/bin:'${PATH}' cmake -G 'Unix Makefiles'\"" >> ~/.bashrc
+    echo "export wincmake_path='/cygdrive/c/Program Files/CMake/bin'" >> ~/.bashrc
+**OR**
 
-### Serial Drivers
+    echo "export wincmake_path='/cygdrive/c/Program Files (x86)/CMake/bin'" >> ~/.bashrc
+
+And if you want to run wincmake manually:
+
+    echo "alias wincmake=\"PATH='\$wincmake_path':'\${PATH}' cmake -G 'Unix Makefiles'\"" >> ~/.bashrc
+
+## Serial Drivers
 
 **Note** Skip this step if you are using Windows 10 or higher, driver is installed automatically.
 
@@ -47,7 +63,7 @@ Install the [PJRC Virtual Serial Port Driver](http://pjrc.com/teensy/serial_inst
 
 Next, install the compiler(s) you want.
 
-### AVR GCC
+## AVR GCC
 
 AVR is used for "older" chips such as the Teensy 1.0(++), Teensy 2.0(++)
 
@@ -60,7 +76,7 @@ the folders in that directory to the Cygwin `/usr/local` directory.  Mine is
 `C:\cygwin64\usr\local`. (You can also just setup the paths, but this is
 faster/simpler. Might screw up your Cygwin though).
 
-### ARM EABI
+## ARM EABI
 
 ARM is used for "newer" chips such as Teensy 3.0/3.1, Infinity Keyboard, McHCK, etc.
 
@@ -74,6 +90,6 @@ Then extract all the folders/files in the zip to the Cygwin `/usr/local`
 directory.  Mine is `C:\cygwin64\usr\local`.  Or, you can setup paths using
 the installer (you have to be more careful, avoid spaces in paths).
 
-### What's next
+# What's next
 
 Please see [[Configuration|Configuration]] to setup your keyboard.
