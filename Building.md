@@ -2,6 +2,9 @@ This page describes how to build the keyboard firmware.
 If you wish to compile the bootloader instead,
 see the [[Bootloader|Bootloader]] page.
 
+# If you are new to this, try using the compilation scripts [HERE](https://github.com/kiibohd/controller/tree/master/Keyboards)
+Fewer things to mess up.
+
 Building
 --------
 
