@@ -62,7 +62,7 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
 
     brew tap PX4/homebrew-px4
     brew update
-    brew install gcc-arm-none-eabi-49 dfu-util
+    brew install gcc-arm-none-eabi dfu-util
 
 ### What's next
 
