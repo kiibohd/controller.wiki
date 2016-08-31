@@ -50,7 +50,7 @@ Install homebrew - http://brew.sh/
 
 In general, install the following packages
 
-    brew install cmake libusb
+    brew install cmake libusb ctags
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
@@ -68,7 +68,7 @@ Or
 
     brew tap Caskroom/cask
     brew update
-    brew install Caskroom/cask/gcc-arm-embedded
+    brew install gcc-arm-embedded dfu-util
 
 ### What's next
 
