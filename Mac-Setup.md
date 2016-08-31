@@ -64,6 +64,12 @@ If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based c
     brew update
     brew install gcc-arm-none-eabi dfu-util
 
+Or
+
+    brew tap Caskroom/cask
+    brew update
+    brew install Caskroom/cask/gcc-arm-embedded
+
 ### What's next
 
 Please see [[Configuration|Configuration]] to setup your keyboard.
