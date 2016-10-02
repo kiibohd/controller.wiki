@@ -10,6 +10,8 @@ Install Xcode - https://itunes.apple.com/us/app/xcode/id497799835
 
 Install the Xcode command line tools - https://developer.apple.com/downloads/index.action
 
+Install the ARM Embedded Toolchain - https://launchpad.net/gcc-arm-embedded
+
 Accept the Xcode license by opening it, or running `xcodebuild -license`
 
 Open a terminal for the following steps. Choose either the macports or homebrew section below - not both.
