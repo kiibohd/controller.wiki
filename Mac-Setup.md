@@ -70,7 +70,7 @@ Or
 
     brew tap Caskroom/cask
     brew update
-    brew install gcc-arm-embedded dfu-util
+    brew install Caskroom/cask/gcc-arm-embedded dfu-util
 
 ### What's next
 
