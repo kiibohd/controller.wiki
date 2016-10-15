@@ -56,7 +56,7 @@ In general, install the following packages
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
-    brew tap larsimmisch/homebrew-avr
+    brew tap osx-cross/homebrew-avr
     brew update
     brew install avr-binutils avr-gcc avr-libc
 
