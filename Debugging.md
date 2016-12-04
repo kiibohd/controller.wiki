@@ -37,7 +37,7 @@ been assigned to: `Device Manager->Ports (COM & LPT)->Teensy USB Serial`. In
 brackets it will say which COM port (e.g. COM3)
 
 putty works well when using DTR/DSR or RTS/CTS flow control.
-KiTTY has auto-reconnect feature so you don't have to reopen the window every refresh.
+KiTTY has auto-reconnect feature so you don't have to reopen the window every refresh. Just don't type anything into a terminal while the port is inactive (read: controller is rebooting or frozen)
 
 | Setting         | Value                                 |
 | --------------- | ------------------------------------- |
