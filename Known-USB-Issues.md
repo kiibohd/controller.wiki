@@ -13,7 +13,7 @@ Another way to resolve this would be to force re-init USB devices during boot-up
 
 ### Known Affected Systems
 
-* TODO
+* Windows 7 64 bit (Dell OptiPlex 790)
 
 # Suspend/Resume
 
