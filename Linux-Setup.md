@@ -39,7 +39,7 @@ Open up a terminal and run the following commands (you can copy/paste if you wan
 
 In general, install the following packages
 
-    sudo apt-get install git cmake ctags libusb-1.0-0-dev
+    sudo apt-get install git cmake exuberant-ctags libusb-1.0-0-dev
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
