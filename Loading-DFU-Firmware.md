@@ -11,7 +11,7 @@ This page describes how to load the kiibohd firmware on to your keyboard using v
 ### Step 1: Driver Installation
 
 **REQUIRED FILES:**
-* Download and unzip the Windows Kii-DFU loader utility [kii-dfu](https://s3.amazonaws.com/configurator-assets/kii-dfu_win-0.2e.zip) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
+* Download and unzip the Windows Kii-DFU loader utility [kii-dfu](http://ktype.link/windows) (source code is also available [here](https://github.com/kiibohd/kii-dfu) and [here](http://dfu-util.sourceforge.net)).
 **NOTE:** This is not the same as the DFU loader utility. It includes extra files for Windows. If you choose to download DFU loader only you will only have access to the CLI command line.
 
 * Zadig USB Driver - (http://zadig.akeo.ie/)
