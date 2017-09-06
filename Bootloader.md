@@ -66,6 +66,7 @@ First, install the following Cygwin packages.
 * gcc-core
 * gcc-g++
 * ruby
+* ruby-devel
 * rubygems
 * gmp
 * libgmp-devel
