@@ -64,11 +64,11 @@ As usual, Cygwin requires quite a bit more setup than Linux (or Mac).
 First, install the following Cygwin packages.
 
 * gcc-core
-* gcc-c++
+* gcc-g++
 * ruby
 * rubygems
 * gmp
-* gmp-devel
+* libgmp-devel
 * make
 * autotools
 
