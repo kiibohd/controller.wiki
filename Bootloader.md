@@ -68,8 +68,12 @@ First, install the following Cygwin packages.
 * ruby
 * ruby-devel
 * rubygems
+* rubygems
 * gmp
 * libgmp-devel
+* libusb1.0
+* libusb1.0-devel
+* libffi-devel
 * make
 * autotools
 
@@ -98,6 +102,6 @@ Finally, ready to flash. Make sure to replace ttyS5 with your serial port.
 
 ```bash
 cd 
-programmer/flash.rb name=buspirate:dev=<serial port> <bootloader binary> <address>
-programmer/flash.rb name=buspirate:dev=/dev/ttyS5 kiibohd_bootloader.bin 0
+ruby programmer/flash.rb name=buspirate:dev=<serial port> <bootloader binary> <address>
+ruby programmer/flash.rb name=buspirate:dev=/dev/ttyS5 kiibohd_bootloader.bin 0
 ```
