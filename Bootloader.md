@@ -101,7 +101,7 @@ Clone the programmer [git repository](https://github.com/kiibohd/programmer).
 Finally, ready to flash. Make sure to replace ttyS5 with your serial port.
 
 ```bash
-cd 
+git clone https://github.com/kiibohd/programmer.git
 ruby programmer/flash.rb name=buspirate:dev=<serial port> <bootloader binary> <address>
 ruby programmer/flash.rb name=buspirate:dev=/dev/ttyS5 kiibohd_bootloader.bin 0
 ```
