@@ -16,7 +16,33 @@ Accept the Xcode license by opening it, or running `xcodebuild -license`
 
 Open a terminal for the following steps. Choose either the macports or homebrew section below - not both.
 
-### Macports
+### Homebrew
+
+Install homebrew - http://brew.sh/
+
+In general, install the following packages
+
+    brew install cmake libusb ctags
+
+If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
+
+    brew tap osx-cross/homebrew-avr
+    brew update
+    brew install avr-binutils avr-gcc avr-libc
+
+If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
+
+    brew tap PX4/homebrew-px4
+    brew update
+    brew install gcc-arm-none-eabi dfu-util
+
+Or
+
+    brew tap Caskroom/cask
+    brew update
+    brew install Caskroom/cask/gcc-arm-embedded dfu-util
+
+### Macports (Not Recommended)
 
 Install macports - https://guide.macports.org/#installing.xcode
 
@@ -45,32 +71,6 @@ If you don't know what to install, then install everything above. It won't hurt!
 arm-none-eabi-gcc that Macports currently has (4.7.3). This is due to a bug
 with lto (link time optimizations) which makes the resulting binary too big to
 fit on the chip (must be less than 4096 Bytes).
-
-### Homebrew
-
-Install homebrew - http://brew.sh/
-
-In general, install the following packages
-
-    brew install cmake libusb ctags
-
-If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
-
-    brew tap osx-cross/homebrew-avr
-    brew update
-    brew install avr-binutils avr-gcc avr-libc
-
-If you want to build for Teensy 3, the Infinity Keyboard, or another ARM based chip, install the following
-
-    brew tap PX4/homebrew-px4
-    brew update
-    brew install gcc-arm-none-eabi dfu-util
-
-Or
-
-    brew tap Caskroom/cask
-    brew update
-    brew install Caskroom/cask/gcc-arm-embedded dfu-util
 
 ### What's next
 
