@@ -2,7 +2,7 @@
 
 This makes it easy, follow the instructions for [Ubuntu Linux](https://github.com/kiibohd/controller/wiki/Linux-Setup#ubuntu).
 
-All Linux steps apply. **Except **when it comes to DFU and loading the firmware onto the keyboard.
+All Linux steps apply. **Except** when it comes to DFU and loading the firmware onto the keyboard.
 
 
 # Windows 10 and Lower - Cygwin
