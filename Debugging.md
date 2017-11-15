@@ -19,7 +19,7 @@ $ screen /dev/ttyACM0
 Note: You will need sudo/root priviledges if you haven't
 installed the `98-kiibohd.rules` file to `/etc/udev/rules.d`.
 
-To exit the screen program you can use Ctrl + a, followed by k and confirming with y.
+To exit the screen program you can use `Ctrl + a`, followed by `k` and confirming with `y`.
 ### Mac OS X
 
 I recommend screen (can be installed via Macports).
