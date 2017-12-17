@@ -1,3 +1,5 @@
+**NOTE**: It's much easier to modify the `.bash` scripts to configure your keyboard than manually configuring CMake [here](../../blob/master/Keyboards).
+
 The CMake files are used to configure the whole build system. By editing these files you can choose the microcontroller, keyboard layout, output format, debugging, etc.
 
 CMake Info
@@ -15,8 +17,8 @@ For example, to build the Infinity Keyboard default configuration:
 ```bash
 $ mkdir build_infinity
 $ cd build_infinity
-$ cmake -DCHIP=mk20dx128vlf5 -DScanModule=MD1 -DMacroModule=PartialMap \
-        -DOutputModule=pjrcUSB -DDebugModule=full -DBaseMap=defaultMap \
+$ cmake -DCHIP=mk20dx128vlf5 -DScanModule=Infinity_60 -DMacroModule=PartialMap \
+        -DOutputModule=USB -DDebugModule=full -DBaseMap=defaultMap \
         -DDefaultMap="md1Overlay stdFuncMap" -DPartialMaps="hhkbpro2" \
         ..
 $ make
@@ -45,9 +47,7 @@ Open up CMakeLists.txt in your favourite text editor. You are looking for:
 #| You _MUST_ clean the build directory if you change this value
 #|
 set( CHIP
-#	"at90usb162"       # Teensy   1.0 (avr)
 #	"atmega32u4"       # Teensy   2.0 (avr)
-#	"at90usb646"       # Teensy++ 1.0 (avr)
 #	"at90usb1286"      # Teensy++ 2.0 (avr)
 #	"mk20dx128"        # Teensy   3.0 (arm)
     "mk20dx128vlf5"    # McHCK    mk20dx128vlf5
@@ -113,7 +113,7 @@ Open up CMakeLists.txt in your favourite text editor.  Look for:
 #| Please look at the {Scan,Macro,Output,Debug} for information on the modules and how to create new ones
 
 ##| Deals with acquiring the keypress information and turning it into a key index
-set(   ScanModule "MD1"
+set(   ScanModule "Infinity_60"
     CACHE STRING "Scan Module" )
 
 ##| Provides the mapping functions for DefaultMap and handles any macro processing before sending to the OutputModule
@@ -121,7 +121,7 @@ set(  MacroModule "PartialMap"
     CACHE STRING "Macro Module" )
 
 ##| Sends the current list of usb key codes through USB HID
-set( OutputModule "pjrcUSB"
+set( OutputModule "USB"
     CACHE STRING "Output Module" )
 
 ##| Debugging source to use, each module has it's own set of defines that it sets
