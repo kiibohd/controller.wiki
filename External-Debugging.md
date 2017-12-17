@@ -55,7 +55,7 @@ I'll be using [ergodox.bash](https://github.com/kiibohd/controller/blob/master/K
 
 Only one variable you need to change in `ergodox.bash`.
 ```bash
-OutputModule="usbMuxUart"
+OutputModule="USBxUART"
 ```
 
 For convenience you can also add `remote_reload` to your DefaultMap, this enables jumping to the bootloader from the cli. Very convenient for debugging, though a security hazard to leave on by default.
