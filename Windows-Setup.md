@@ -2,8 +2,10 @@
 
 **Recommended (a)**
 
-The easiest option is to setup Docker for your computer and use a native Linux compiler to build/test the firmware.
+The easiest option is to setup [Docker](../../tree/master/Dockerfiles) for your computer and use a native Linux compiler to build/test the firmware.
 This should work for Windows 7+.
+
+You'll need to have `git` installed in order to download the source code.
 
 
 # Windows 10+ - Windows Subsystem for Linux
