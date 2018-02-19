@@ -1,6 +1,17 @@
-Linux is the ideal build environment. At the moment you must install all the software yourself, but in the near future I'll make available an Arch Linux VM for building/manufacturing tests.
+Linux is the ideal build environment.
+And the easiest way to install all the necessary dependencies is to use Docker.
 
-Note: Try to choose a recent distribution as the virtual console is broken in the 3.10 linux kernel, but fixed in later versions such as 3.16 or 3.19
+
+### Docker
+
+Most Linux distributions have a `docker` package available.
+You won't have to worry about having the incorrect package versions by using docker as the Dockerfiles are supported by the developers.
+
+* Install `git`
+* Install [Docker](../../tree/master/Dockerfiles)
+
+And you should be all ready to start building and testing firmware.
+
 
 ### Arch Linux
 
