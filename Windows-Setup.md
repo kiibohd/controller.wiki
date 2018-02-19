@@ -1,5 +1,7 @@
 # Windows 10+ - Windows Subsystem for Linux
 
+**Recommended**
+
 This makes it easy, follow the instructions for [Ubuntu Linux](https://github.com/kiibohd/controller/wiki/Linux-Setup#ubuntu).
 
 All Linux steps apply. **Except** when it comes to DFU and loading the firmware onto the keyboard.
@@ -38,6 +40,7 @@ is fine. Make sure the following are installed:
 Please note, I use cygwin term exclusively for any command line options.
 Unless mentioned otherwise, use it.  Do NOT use CMD or Powershell.
 
+
 ## CMake
 
 Also install the [Windows version of CMake](http://cmake.org/cmake/resources/software.html)
@@ -55,6 +58,15 @@ And if you want to run wincmake manually:
 
     echo "alias wincmake=\"PATH='\$wincmake_path':'\${PATH}' cmake -G 'Unix Makefiles'\"" >> ~/.bashrc
 
+
+## Python 3
+
+Along with the Cygwin version of Python 3, you'll also need the Windows version of Python 3.
+This is due to complications of requiring a non-Cygwin ARM compiler for KLL compilation.
+
+Please install the latest stable version of [Python 3](https://www.python.org/downloads/windows/).
+
+
 ## Serial Drivers
 
 **Note** Skip this step if you are using Windows 10 or higher, driver is installed automatically.
@@ -62,6 +74,7 @@ And if you want to run wincmake manually:
 Install the [PJRC Virtual Serial Port Driver](http://pjrc.com/teensy/serial_install.exe). This is necessary to communicate with the keyboards virtual terminal. It is not needed to build, but can be very helpful in debugging.
 
 Next, install the compiler(s) you want.
+
 
 ## AVR GCC
 
@@ -75,6 +88,7 @@ Extract the files to a directory, say `C:\avr8-gnu-toolchain`. Then copy all
 the folders in that directory to the Cygwin `/usr/local` directory.  Mine is
 `C:\cygwin64\usr\local`. (You can also just setup the paths, but this is
 faster/simpler. Might screw up your Cygwin though).
+
 
 ## ARM EABI
 
