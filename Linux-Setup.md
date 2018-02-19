@@ -8,7 +8,7 @@ All packages are available in the official Arch repositories (AUR not needed).
 
 In general, install the following packages
 
-    pacman -S --needed git cmake make python libusb ctags
+    pacman -S --needed git cmake ninja python libusb ctags gcc
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
@@ -39,7 +39,7 @@ Open up a terminal and run the following commands (you can copy/paste if you wan
 
 In general, install the following packages
 
-    sudo apt-get install git cmake exuberant-ctags libusb-1.0-0-dev
+    sudo apt-get install git cmake exuberant-ctags libusb-1.0-0-dev ninja gcc python3
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
@@ -68,7 +68,8 @@ If you do not see your distribution listed then you can still build as long as y
 - ctags (recommended, not required)
 - python3
 - libusb1.0 (and -devel)
-- make
+- make (or ninja)
+- gcc (necessary for host-side KLL testing)
 
 AVR Specific (Teensy 1.0/++,2.0/++) (try to use something recent, suggested
 versions below)
