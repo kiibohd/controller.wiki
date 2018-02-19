@@ -11,6 +11,10 @@ There are two main package managers for Mac command line programs - ports, and h
 * Accept the Xcode license by opening it, or running `xcodebuild -license`.
 * Open a terminal for the following steps. Choose either the macports or homebrew section below - not both.
 
+**OR**
+
+* Install [Docker](../../tree/master/Dockerfiles) and follow these instructions after cloning the controller git repository.
+
 
 ### Homebrew
 
