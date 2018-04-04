@@ -19,7 +19,7 @@ All packages are available in the official Arch repositories (AUR not needed).
 
 In general, install the following packages
 
-    pacman -S --needed git cmake ninja python libusb ctags gcc
+    pacman -S --needed git cmake ninja python libusb ctags gcc lsb-release
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
