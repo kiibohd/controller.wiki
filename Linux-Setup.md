@@ -50,7 +50,7 @@ Open up a terminal and run the following commands (you can copy/paste if you wan
 
 In general, install the following packages
 
-    sudo apt-get install git cmake exuberant-ctags libusb-1.0-0-dev ninja gcc python3
+    sudo apt-get install git cmake exuberant-ctags libusb-1.0-0-dev ninja-build gcc python3 lsb-release bsdmainutils
 
 If you want to build for Teensy 1, Teensy 2, or other AVR based chip, install the following
 
