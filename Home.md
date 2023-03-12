@@ -1,1 +1,1 @@
-# New Wiki: [https://kiibohd.github.io/wiki/](https://kiibohd.github.io/wiki/#/Quickstart)
+# Install the drivers: [Drivers](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
